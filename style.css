@@ -1,0 +1,75 @@
+body {
+    background-color: #f1faee;
+}
+
+p {
+    background-color: #a8dadc;
+    position: relative;
+    top: 100px;
+    left: 42%;
+    text-align: center;
+    width: 200px;
+    border-radius: 15px;
+    color: #e63946;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+header {
+    border-radius: 15px;
+    border-color: #a8dadc;
+    background-color: #457b9d;
+    color: white;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: x-large;
+}
+.button-images {
+    background-color: #f1faee;
+    border-color: #f1faee;
+    
+    width: 200px;
+    border-radius: 50%;
+    position: relative;
+    top: 50px;
+    left: 25%;
+    cursor: pointer;
+}
+
+#paper {
+    width: 200px;
+    border-radius: 50%;
+    
+    cursor: pointer;
+}
+
+#scissors {
+    width: 200px;
+    border-radius: 50%;
+    
+    cursor: pointer;
+}
+
+#stone {
+    width: 200px;
+    border-radius: 50%;
+    
+    cursor: pointer;
+}
+
+#reset {
+    background-color: #457b9d;
+    border-color: #1d3557;
+    border-radius: 20px;
+    position: relative;
+    top: 100px;
+    left: 48%;
+    text-align: center;
+}
+#paper1 {
+    position: relative;
+    right: 10%;
+}
